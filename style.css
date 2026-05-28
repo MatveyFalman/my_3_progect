@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #e0d9d6;
+  overflow-x: hidden;
+}
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.left-shape {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 28%;
+  min-width: 180px;
+  height: 100%;
+  background: #FF7900;
+  clip-path: polygon(0 0, 100% 0, 75% 50%, 100% 100%, 0 100%);
+}
+
+.right-shape {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 28%;
+  min-width: 180px;
+  height: 100%;
+  background: #FF7900;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 25% 50%);
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.logo {
+  color: rgba(0, 0, 0, 0.981);
+  font-size: clamp(42px, 8vw, 72px);
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.food-image {
+  width: 100%;
+  max-width: 850px;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  margin: 0 auto;
+  filter: drop-shadow(0 20px 30px rgba(0,0,0,0.3));
+}
+
+.description {
+  margin-top: 30px;
+  color: #3c3c3e;
+  font-size: clamp(16px, 3vw, 24px);
+  font-weight: 600;
+  line-height: 1.5;
+  padding: 0 10px;
+  max-width: 800px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 18px 45px;
+  border-radius: 50px;
+  text-decoration: none;
+  color: white;
+  font-size: clamp(18px, 3vw, 24px);
+  font-weight: bold;
+  background: linear-gradient(90deg, #FF9B00, #FF9B00);
+  box-shadow: 0 10px 25px rgba(255, 121, 0, 0.4);
+  transition: 0.3s ease;
+}
+
+.button:hover {
+  transform: scale(1.05);
+}
+
+.footer {
+  margin-top: 50px;
+  color: #3c3c3e;
+  font-size: 16px;
+  font-weight: bold;
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+
+  .left-shape,
+  .right-shape {
+    width: 35%;
+    min-width: 120px;
+  }
+
+  .food-image {
+    max-width: 100%;
+  }
+
+  .button {
+    padding: 16px 32px;
+  }
+}
